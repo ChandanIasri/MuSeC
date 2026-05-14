@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="mustard_yellow">#D4A017</color>
+    <color name="mustard_yellow_dark">#B8860B</color>
+    <color name="leaf_green">#4C8C2B</color>
+    <color name="leaf_green_dark">#2E6B1F</color>
+    <color name="cream_bg">#FFFBEA</color>
+    <color name="soft_card">#FFF8DC</color>
+    <color name="text_dark">#2B2B2B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

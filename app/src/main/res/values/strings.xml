@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MuSeC</string>
+    <string name="app_title">MuSeC</string>
+    <string name="app_subtitle">Mustard Seed Counter</string>
+    <string name="open_gallery">Open Gallery</string>
+    <string name="capture_image">Capture Image</string>
+    <string name="image_name_default">Image Name: Not Set</string>
+    <string name="seed_count_default">Seed Count: 0</string>
+</resources>
